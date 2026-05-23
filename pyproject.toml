@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gh-pat-doctor"
+version = "0.1.0"
+description = "Diagnose what a GitHub PAT can/can't do. Stop silent no-ops from missing scopes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tubbster-Claw" }]
+keywords = ["github", "pat", "auth", "cli", "devtools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Tubbster-Claw/gh-pat-doctor"
+Issues = "https://github.com/Tubbster-Claw/gh-pat-doctor/issues"
+Sponsor = "https://github.com/sponsors/Tubbster-Claw"
+
+[project.scripts]
+gh-pat-doctor = "gh_pat_doctor:main"
+
+[tool.setuptools]
+py-modules = ["gh_pat_doctor"]
